@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox spacing="20" styleClass="main-container" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="bg.tuvarna.sit.ps.it_team.controllers.DeveloperController" prefWidth="800"
+      prefHeight="550" stylesheets="@css/styles.css">
+
+
+    <VBox spacing="10" prefWidth="250" styleClass="form-pane">
+        <Label text="New developer" id="form-title"/>
+
+        <Label text="Name and family:"/>
+        <TextField fx:id="nameField" promptText="For example Иван Иванов"/>
+
+        <Label text="Level (Position):"/>
+        <ComboBox fx:id="levelCombo" maxWidth="150"/>
+
+        <Label text="Skills (hold Ctrl):"/>
+        <ListView fx:id="techListView" prefHeight="150"/>
+
+        <VBox spacing="10">
+
+            <Button text="Add developer"
+                    onAction="#handleAddDeveloper"
+                    maxWidth="150"
+                    id="add-btn"/>
+
+            <Button text="Remove a developer"
+                    onAction="#handleDeleteDeveloper"
+                    maxWidth="150"
+                    id="delete-btn"/>
+
+        </VBox>
+
+        <Label fx:id="errorStatusLabel" styleClass="error" disable="false" wrapText="true"/>
+        <Label fx:id="successStatusLabel" styleClass="success" disable="false" wrapText="true"/>
+    </VBox>
+
+    <VBox HBox.hgrow="ALWAYS" spacing="10">
+        <Label text="Team list"/>
+
+        <TableView fx:id="developerTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colName" text="Developer" prefWidth="150.0"/>
+                <TableColumn fx:id="colLevel" text="Level" prefWidth="100.0"/>
+                <TableColumn fx:id="colSkills" text="Technologies" prefWidth="240.0"/>
+            </columns>
+        </TableView>
+    </VBox>
+</HBox>
+
+

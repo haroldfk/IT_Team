@@ -1,0 +1,90 @@
+
+.root {
+  -fx-font-family: 'Segoe UI', Arial, sans-serif;
+  -fx-background-color: #f4f6f8; /* Светлосив фон */
+}
+
+
+.main-container {
+  -fx-padding: 20;
+}
+
+
+Label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.form-pane {
+  -fx-background-color: white;
+  -fx-padding: 15;
+  -fx-border-color: #e0e0e0;
+  -fx-border-width: 1;
+  -fx-border-radius: 8;
+}
+
+#form-title {
+  -fx-font-size: 18px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #2c3e50;
+  -fx-padding: 0 0 10 0;
+}
+
+TextField {
+  -fx-border-color: #cccccc;
+  -fx-border-width: 1;
+  -fx-border-radius: 4;
+  -fx-padding: 5;
+}
+
+TextField:focused {
+  -fx-border-color: #3498db;
+  -fx-border-width: 2;
+}
+
+#add-btn {
+  -fx-background-color: #3498db;
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-padding: 8;
+  -fx-border-radius: 4;
+}
+
+#add-btn:hover {
+  -fx-background-color: #2980b9;
+}
+
+#add-btn:pressed {
+  -fx-background-color: #1f618d;
+}
+
+TableView ColumnHeader {
+  -fx-background-color: #ecf0f1;
+  -fx-font-weight: bold;
+}
+
+.error {
+    -fx-text-fill: red;
+}
+
+.success {
+    -fx-text-fill: green;
+}
+
+/* Danger button */
+
+#delete-btn {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8;
+    -fx-border-radius: 4;
+}
+
+#delete-btn:hover {
+    -fx-background-color: #c0392b;
+}
+
+#delete-btn:pressed {
+    -fx-background-color: #922b21;
+}
